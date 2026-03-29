@@ -1,0 +1,11 @@
+{
+  "SKY": {
+    "expired": "2026-03-30",
+    "max_devices": 1,
+    "devices": [],
+    "created_at": "2026-03-29 16:19",
+    "note": "1",
+    "signature": "bae1d1dfef41349d",
+    "active": true
+  }
+}
